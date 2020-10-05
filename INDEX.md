@@ -1,10 +1,13 @@
-# Benvinguts a la WIKI del Projecte1
+# Benvinguts a la WIKI del Projecte1!
 
 ### TEMA 1: Introducció al funcionament de la aplicació web.
 > Capitol 1: Llenguatges de programació.
 
 ### TEMA 2: Entorn client.
-> Capitol 1: Éstetica de la aplicació.
+> Capitol 5: Éstetica de la aplicació.
 
 ### TEMA 3: Entorn servidor.
-> Capitol 1: Servelets.
+> Capitol 10: Servelets.
+
+### TEMA 4: Mesures de seguretat.
+> Capitol 20: Còpies de seguretat amb Git.
