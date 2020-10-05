@@ -1,6 +1,6 @@
 # Benvinguts a la WIKI del Projecte1!
 
-### PRÒLEG.
+### PRÒLEG: Informació bàsica del projecte.
 
 ### TEMA 1: Introducció al funcionament de la aplicació web.
 > Capitol 1: Llenguatges de programació.
